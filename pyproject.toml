@@ -1,0 +1,23 @@
+[project]
+name = "ocr-app"
+version = "1.0.0"
+description = "Desktop OCR application similar to FineReader - recognizes text in images, PDFs, and DjVu files (Russian & English)"
+requires-python = ">=3.10"
+readme = "README.md"
+license = {text = "MIT"}
+dependencies = [
+    "PyQt6>=6.5.0",
+    "pytesseract>=0.3.10",
+    "Pillow>=10.0.0",
+    "pdf2image>=1.16.0",
+    "python-docx>=1.0.0",
+]
+
+[project.scripts]
+ocr-app = "ocr_app.app:main"
+
+[project.gui-scripts]
+ocr-app-gui = "ocr_app.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
